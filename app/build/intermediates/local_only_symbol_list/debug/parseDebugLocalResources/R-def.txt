@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+drawable btn_function_bg
+drawable btn_number_bg
+drawable btn_operator_bg
+id btn0
+id btn1
+id btn2
+id btn3
+id btn4
+id btn5
+id btn6
+id btn7
+id btn8
+id btn9
+id btnAdd
+id btnBackspace
+id btnClear
+id btnDecimal
+id btnDivide
+id btnEquals
+id btnMultiply
+id btnPercent
+id btnSubtract
+id btnToggleSign
+id displayText
+id expressionText
+layout activity_main
+string app_name
+style AppTheme
+style FunctionButton
+style NumberButton
+style OperatorButton

@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.calculator.app-merged_res-31:/drawable_btn_number_bg.xml.flat",
+        "source": "com.example.calculator.app-main-33:/drawable/btn_number_bg.xml"
+    },
+    {
+        "merged": "com.example.calculator.app-merged_res-31:/drawable_btn_operator_bg.xml.flat",
+        "source": "com.example.calculator.app-main-33:/drawable/btn_operator_bg.xml"
+    },
+    {
+        "merged": "com.example.calculator.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.calculator.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.calculator.app-merged_res-31:/drawable_btn_function_bg.xml.flat",
+        "source": "com.example.calculator.app-main-33:/drawable/btn_function_bg.xml"
+    }
+]
